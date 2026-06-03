@@ -1,0 +1,175 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+body {
+    background-color: #e2e2e2; /* Fondo liso gris claro */
+    color: #333;
+    /* Esto centra la caja principal en medio de la pantalla */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* El cuadro que encierra TODO */
+.main-box {
+    background-color: #ffffff;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 1100px;
+    border: 2px solid #ccc;
+}
+
+.main-header {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #b026ff;
+    text-shadow: 0 0 5px rgba(176, 38, 255, 0.5);
+    border-bottom: 2px dashed #ccc;
+    padding-bottom: 10px;
+}
+
+.main-header h1{
+    font-size:4rem;
+}
+
+
+/* Contenedor que divide en izquierda y derecha */
+.container {
+    display: flex;
+    gap: 40px;
+    align-items: flex-start;
+}
+
+/* Cada panel ocupa el 50% del espacio */
+.panel {
+    flex: 1;
+    width: 50%;
+}
+
+.panel h2 {
+    text-align: center;
+    margin-bottom: 25px;
+    color: #555;
+    text-transform: uppercase;
+}
+
+/* --- ESTILOS DEL LADO IZQUIERDO (Formulario) --- */
+.form-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 15px;
+}
+
+.form-group label {
+    font-weight: bold;
+    font-size: 14px;
+}
+
+.form-group input, .form-group select {
+    width: 60%;
+    padding: 8px;
+    border: 1px solid #aaa;
+    border-radius: 4px;
+    background-color: #f9f9f9;
+}
+
+.btn-neon {
+    width: 100%;
+    padding: 15px;
+    margin-top: 20px;
+    background-color: transparent;
+    border: 2px solid #b026ff;
+    color: #b026ff;
+    font-weight: bold;
+    font-size: 16px;
+    cursor: pointer;
+    transition: all 0.3s;
+    border-radius: 4px;
+}
+
+.btn-neon:hover {
+    background-color: #b026ff;
+    color: white;
+    box-shadow: 0 0 15px #b026ff;
+}
+
+.stats-footer {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 50px;
+    border-top: 1px solid #ddd;
+    padding-top: 20px;
+    font-size: 14px;
+}
+
+
+
+.humanity-status, .implants-list {
+    width: 48%;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 15px;
+    background-color: #ddd;
+    border: 1px solid #999;
+    margin-top: 5px;
+}
+
+.progress-fill {
+    height: 100%;
+    background-color: #00d8ff;
+    transition: width 0.3s ease;
+}
+
+/* --- ESTILOS DEL LADO DERECHO (Silueta) --- */
+.assembly-layout {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+}
+
+.silhouette-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* CONTROL DE TAMAÑO Y COLOR DE LA SILUETA */
+.silhouette {
+    width: 320px;
+    max-width: 320px;
+    height: auto;
+    stroke: #b026ff;
+    stroke-width: 4;
+    fill: transparent;
+    filter: drop-shadow(0 0 8px #b026ff);
+}
+
+.labels-left, .labels-right {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+}
+
+.slot-label {
+    border: 1px solid #b026ff;
+    color: #b026ff;
+    padding: 8px;
+    font-size: 11px;
+    font-weight: bold;
+    background-color: rgba(176, 38, 255, 0.05);
+    text-align: center;
+    border-radius: 4px;
+    min-width: 90px;
+}

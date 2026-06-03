@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Crea tu personaje</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    
+    <div class="main-box">
+        <header class="main-header">
+            <h1>Contructor de personaje</h1>
+        </header>
+
+        <main class="container">
+            <section class="panel left-panel">
+                <h2>Configuración de personake</h2>
+                
+                <div class="form-group">
+                    <label>Categoria:</label>
+                    <select id="sel-category">
+                        <option value="HEAD">Casco</option>
+                        <option value="TORSO">Pechera</option>
+                        <option value="ARMS">Mangas</option>
+                        <option value="LEGS">Pantalones</option>
+                        <option value="OS">OS</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Nombre item:</label>
+                    <input type="text" id="inp-name" value="NEURAL_INTERFACE_V1">
+                </div>
+
+                <div class="form-group">
+                    <label>Rareza:</label>
+                    <select id="sel-rarity">
+                        <option value="COMMON">Común</option>
+                        <option value="RARE">Raro</option>
+                        <option value="EPIC">Epico</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label>Costo:</label>
+                    <input type="number" id="inp-cost" value="12" min="0" max="100">
+                </div>
+
+                <div class="form-group">
+                    <label>Poder:</label>
+                    <input type="number" id="inp-power" value="75" min="0">
+                </div>
+
+                <button id="btn-configure" class="btn-neon">Configurar equipo</button>
+
+                <div class="stats-footer">
+                    <div class="implants-list">
+                        <h3>Instalado</h3>
+                        <p>[List: <span id="installed-list">CYBER_JACKET_L2, CARGO_PANTS</span>]</p>
+                    </div>
+                    <div class="humanity-status">
+                        <h3>Humanidad</h3>
+                        <p id="humanity-text">Nivel humanidad [Bar: 88/100]</p>
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="humanity-fill" style="width: 88%;"></div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="panel right-panel">
+    <h2>Ensamble</h2>
+
+    <div class="assembly-layout">
+
+        <div class="labels-left">
+            <div class="slot-label" id="lbl-left-arm">
+                Brazo izquierdo<br>[OPEN]
+            </div>
+        </div>
+
+        <div class="silhouette-container">
+            <svg viewBox="0 0 200 400" class="silhouette" width="200">
+                <circle cx="100" cy="40" r="25" />
+                <line x1="100" y1="65" x2="100" y2="75" />
+                <polygon points="75,75 125,75 115,180 85,180" />
+                <polygon points="70,80 30,150 45,155 80,90" />
+                <polygon points="130,80 170,150 155,155 120,90" />
+                <polygon points="85,185 85,320 60,320 60,185" />
+                <polygon points="115,185 115,320 140,320 140,185" />
+            </svg>
+        </div>
+
+        <div class="labels-right">
+            <div class="slot-label" id="lbl-head">Cabeza<br>[OPEN]</div>
+            <div class="slot-label" id="lbl-torso">Pechera<br>[EQUIPPED: CYBER_JACKET_L2]</div>
+            <div class="slot-label" id="lbl-right-arm">Brazo derecho<br>[OPEN]</div>
+            <div class="slot-label" id="lbl-legs">Pantalones<br>[EQUIPPED: CARGO_PANTS]</div>
+        </div>
+    </div>
+            </section>
+        </main>
+        </div>
+
+    <script src="models/ComponenteCuerpo.js"></script>
+    <script src="models/ComponenteBiomecanico.js"></script>
+    <script src="models/ComponenteNeurodigital.js"></script>
+    <script src="js/gestorSlots.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/main.js"></script>
+</body>
+</html>
